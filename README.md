@@ -25,7 +25,7 @@ keep the plugin's target below that one's, or it will turn the boost back down.
 
 ## Install
 
-User plugins need your own Vencord build (see Vencord's guide on installing custom plugins).
+You need Git, Node.js and pnpm. User plugins need your own Vencord build (see Vencord's guide on installing custom plugins).
 
 ```sh
 git clone https://github.com/Vendicated/Vencord.git

@@ -22,15 +22,18 @@ if [[ "$built" == "$head" && -z "$plugin_stamp" && "${1:-}" != "--force" ]]; the
     exit 0
 fi
 
-corepack pnpm install --frozen-lockfile --silent
+if command -v pnpm >/dev/null; then pnpm=(pnpm); else pnpm=(corepack pnpm); fi
+"${pnpm[@]}" install --frozen-lockfile --silent
 # keep the working build if the new one fails
-rm -rf dist.prev && cp -a dist dist.prev
-if corepack pnpm build --standalone --disable-updater >/dev/null 2>"$log"; then
+rm -rf dist.prev
+if [[ -d dist ]]; then cp -a dist dist.prev; fi
+if "${pnpm[@]}" build --standalone --disable-updater >/dev/null 2>"$log"; then
     rm -rf dist.prev
     echo "$head" > dist/.built-from
     echo "Built Vencord $(git rev-parse --short HEAD); restart Vesktop to use it"
 else
-    rm -rf dist && mv dist.prev dist
+    rm -rf dist
+    if [[ -d dist.prev ]]; then mv dist.prev dist; fi
     echo "Build of $(git rev-parse --short HEAD) FAILED, kept the old one; see $log" >&2
     exit 1
 fi

@@ -1,5 +1,5 @@
 /*
- * VoiceLeveler: a local Vencord user plugin for Vesktop.
+ * VoiceLeveler: a Vencord user plugin for Vesktop.
  * Levels every person in a voice call by moving their Discord user volume.
  * Only works where Discord plays voices with Web Audio (Vesktop / Discord in a browser).
  */
