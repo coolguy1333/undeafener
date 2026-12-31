@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/coolguy1333/undeafener/compare/v1.0.0...v1.0.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* license under GPL-3.0-or-later to match vencord ([9524f81](https://github.com/coolguy1333/undeafener/commit/9524f8186cb5a464033b2075f4459e72ada99abc))
+* license under GPL-3.0-or-later to match Vencord ([715ec14](https://github.com/coolguy1333/undeafener/commit/715ec142d99746a760b846ec16d38115c7394414))
+
 ## 1.0.0 (2026-12-31)
 
 
