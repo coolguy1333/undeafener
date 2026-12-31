@@ -1,4 +1,7 @@
 /*
+ * Copyright (c) 2026 Lawson Fingland (https://github.com/coolguy1333)
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ *
  * VoiceLeveler: a Vencord user plugin for Vesktop.
  * Levels every person in a voice call by moving their Discord user volume.
  * Only works where Discord plays voices with Web Audio (Vesktop / Discord in a browser).

@@ -1,4 +1,7 @@
 /*
+ * Copyright (c) 2026 Lawson Fingland (https://github.com/coolguy1333)
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ *
  * VoiceLeveler core: measures every remote voice in the call and moves that person's
  * Discord user volume so everyone ends up about equally loud.
  *
