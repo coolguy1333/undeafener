@@ -50,6 +50,13 @@ that fails. Restart Vesktop afterwards. To go back to stock, clear the Vencord L
 - `index.tsx`: the Vencord wiring
 - `update-vencord.sh`: updates and rebuilds Vencord
 
+## License
+
+Copyright (c) 2026 Lawson Fingland (https://github.com/coolguy1333)
+
+GPL-3.0-or-later, the same license as Vencord. See `LICENSE`. Version 1.0.0 was published under
+PolyForm Noncommercial 1.0.0.
+
 ## Releases
 
 Versions are vMAJOR.MINOR.PATCH, made by release-please from conventional commits. See `CHANGELOG.md`.

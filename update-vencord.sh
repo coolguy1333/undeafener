@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 Lawson Fingland (https://github.com/coolguy1333)
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Pull the latest Vencord and rebuild it (with its user plugins) for Vesktop.
 # Run it from the plugin folder inside a Vencord checkout (src/userplugins/voiceLeveler),
 # or set VENCORD_DIR. Vesktop loads the checkout's dist folder (its "Vencord location"); the new
