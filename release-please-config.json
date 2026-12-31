@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "include-component-in-tag": false,
+  "include-v-in-tag": true,
+  "bootstrap-sha": "810f81706d6850c55e8623205212adf1c1ab5530",
+  "packages": {
+    ".": {
+      "release-type": "simple",
+      "package-name": "undeafener",
+      "version-file": "VERSION",
+      "initial-version": "1.0.0",
+      "changelog-path": "CHANGELOG.md"
+    }
+  }
+}
